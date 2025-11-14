@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "677978963409",
+    "project_id": "local-scout-app",
+    "storage_bucket": "local-scout-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:677978963409:android:e6efa7e7efce039e9874f0",
+        "android_client_info": {
+          "package_name": "com.example.local_scout_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_dZE3kCIQMDb4r62s0hl7eZ2-eoXn4v8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
